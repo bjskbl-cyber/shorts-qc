@@ -13,6 +13,39 @@ your video anywhere.
 > 像素格式兼容性、响度、静音、黑帧/冻结帧、字幕时间轴和音乐署名文件。
 > 工具在本机运行，不上传视频。
 
+## Install in one command
+
+```bash
+pipx install git+https://github.com/bjskbl-cyber/shorts-qc.git
+# or: python -m pip install git+https://github.com/bjskbl-cyber/shorts-qc.git
+```
+
+(PyPI release is prepared; this command will become `pipx install shorts-qc`.)
+
+## What the output looks like
+
+Real run on a 720×1280 test clip:
+
+```console
+$ shorts-qc check clip.mp4 --preset youtube-shorts
+shorts-qc report: clip.mp4
+Preset: youtube-shorts
+Summary: 14 PASS, 0 WARN, 1 FAIL
+
+[video]
+  PASS duration: 6.000 s
+  PASS resolution / aspect ratio: 720×1280; ratio 0.5625
+  PASS codec: h264
+  PASS pixel format: yuv420p
+[audio]
+  FAIL integrated loudness: -21.8 LUFS (target about -14 LUFS)
+       -> Normalize loudness before publishing; platforms may turn loud audio down.
+  PASS true peak: -17.7 dBTP
+[frames]
+  PASS black frames: none detected
+  PASS frozen frames: none detected
+```
+
 ## Why
 
 A video can look fine in an editor and still fail after export. Common

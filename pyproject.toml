@@ -26,6 +26,11 @@ classifiers = [
 [project.scripts]
 shorts-qc = "shorts_qc.cli:main"
 
+[project.urls]
+Homepage = "https://github.com/bjskbl-cyber/shorts-qc"
+Repository = "https://github.com/bjskbl-cyber/shorts-qc"
+Issues = "https://github.com/bjskbl-cyber/shorts-qc/issues"
+
 [project.optional-dependencies]
 dev = ["pytest>=7"]
 
