@@ -86,4 +86,4 @@ def test_module_version():
         capture_output=True,
         text=True,
     )
-    assert result.stdout.strip() == "shorts-qc 0.1.0"
+    assert result.stdout.strip() == "shorts-qc 0.1.1"
