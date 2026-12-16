@@ -16,11 +16,9 @@ your video anywhere.
 ## Install in one command
 
 ```bash
-pipx install git+https://github.com/bjskbl-cyber/shorts-qc.git
-# or: python -m pip install git+https://github.com/bjskbl-cyber/shorts-qc.git
+pipx install shorts-qc
+# or: python -m pip install shorts-qc
 ```
-
-(PyPI release is prepared; this command will become `pipx install shorts-qc`.)
 
 ## What the output looks like
 
